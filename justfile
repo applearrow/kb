@@ -3,7 +3,7 @@
 
 set shell := ["bash", "-euo", "pipefail", "-c"]
 
-wiki_dir := env("KB_WIKI_DIR", env("HOME") / "kb-wiki")
+wiki_dir := env("KB_WIKI_DIR", env("HOME") / "dev/docs/kb-wiki")
 
 # List all available recipes
 [private]

@@ -14,7 +14,7 @@ GitHub:
                                       │ git pull / push (manual o Obsidian Git)
                                       ▼
 Local:
-└── ~/kb-wiki/                ← Carpeta clonada abierta como Vault en Obsidian
+└── ~/dev/docs/kb-wiki/                ← Carpeta clonada abierta como Vault en Obsidian
     ├── .git/info/exclude     ← Ignora .obsidian/ para no contaminar la wiki
     ├── .obsidian/            ← Configuración local de Obsidian (no versionada)
     ├── images/               ← Carpeta de imágenes y adjuntos
@@ -38,7 +38,7 @@ just install --with-git-plugin --open
 ```
 
 El script:
-1. Clona `https://github.com/applearrow/kb.wiki.git` en `~/kb-wiki` (puedes cambiar la ruta con `--dir` o usar SSH con `--ssh`).
+1. Clona `https://github.com/applearrow/kb.wiki.git` en `~/dev/docs/kb-wiki` (puedes cambiar la ruta con `--dir` o usar SSH con `--ssh`).
 2. Añade `.obsidian/` y archivos del sistema operativo a `.git/info/exclude`.
 3. Crea la carpeta `images/`.
 4. Genera o actualiza (merge) `.obsidian/app.json` con enlaces Markdown estándar y carpeta de adjuntos `images`.
@@ -53,7 +53,7 @@ El script:
 ### Opción B — Instalación manual
 
 ```bash
-git clone https://github.com/applearrow/kb.wiki.git ~/kb-wiki
+git clone https://github.com/applearrow/kb.wiki.git ~/dev/docs/kb-wiki
 ```
 
 Y aplica los 4 ajustes detallados en [docs/instalacion.md](docs/instalacion.md).

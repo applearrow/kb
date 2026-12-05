@@ -28,7 +28,7 @@ fatal: repository 'https://github.com/applearrow/kb.wiki.git/' not found
 1. Asegúrate de que `.obsidian/` está en `.git/info/exclude` (o `.gitignore`).
 2. Quítala del índice de Git **sin borrarla de tu disco** (`--cached`):
    ```bash
-   cd ~/kb-wiki
+   cd ~/dev/docs/kb-wiki
    git rm -r --cached .obsidian
    git commit -m "chore: dejar de versionar .obsidian"
    git push
@@ -42,7 +42,7 @@ fatal: repository 'https://github.com/applearrow/kb.wiki.git/' not found
 - **Sintaxis de wikilink:** estás usando `![[captura.png]]`. Cámbialo a Markdown estándar: `![captura](images/captura.png)`.
 - **Ajuste activo en Obsidian:** revisa **Settings → Files and links → Use `[[Wikilinks]]`** y asegúrate de que está **desactivado**.
 - **Espacios en el nombre de la imagen:** si una imagen se llama `Captura de pantalla 2026.png`, el enlace Markdown debe codificar espacios (`%20`) o, mejor aún, renombra el archivo con guiones (`captura-2026.png`).
-- **Imagen no subida a Git:** ejecuta `git -C ~/kb-wiki status` y comprueba que el archivo dentro de `images/` se añadió al commit y se hizo `push`.
+- **Imagen no subida a Git:** ejecuta `git -C ~/dev/docs/kb-wiki status` y comprueba que el archivo dentro de `images/` se añadió al commit y se hizo `push`.
 
 ---
 
@@ -95,7 +95,7 @@ Y mantén desactivada la opción **Use `[[Wikilinks]]`** en Obsidian.
 **Solución:**
 1. Revisa qué archivos están en conflicto:
    ```bash
-   cd ~/kb-wiki
+   cd ~/dev/docs/kb-wiki
    git status
    ```
 2. Abre los archivos marcados (puedes abrirlos en el editor o en el propio Obsidian) y resuelve las marcas `<<<<<<<`, `=======`, `>>>>>>>`.

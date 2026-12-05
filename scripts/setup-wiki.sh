@@ -7,7 +7,7 @@ PROJECT_ROOT="$(cd "${SCRIPT_DIR}/.." && pwd)"
 DEFAULT_HTTPS_URL="https://github.com/applearrow/kb.wiki.git"
 DEFAULT_SSH_URL="git@github.com:applearrow/kb.wiki.git"
 WIKI_URL="${DEFAULT_HTTPS_URL}"
-TARGET_DIR="${HOME}/kb-wiki"
+TARGET_DIR="${HOME}/dev/docs/kb-wiki"
 USE_GITIGNORE=false
 WITH_TEMPLATES=false
 WITH_GIT_PLUGIN=false
@@ -26,7 +26,7 @@ Uso: $(basename "$0") [opciones]
 Clona la GitHub Wiki y la deja preparada como vault de Obsidian 100% compatible.
 
 Opciones:
-  --dir <ruta>         Directorio local del vault (por defecto: ~/kb-wiki)
+  --dir <ruta>         Directorio local del vault (por defecto: ~/dev/docs/kb-wiki)
   --repo <url>         URL del repositorio .wiki.git (por defecto: ${DEFAULT_HTTPS_URL})
   --ssh                Usar URL SSH (${DEFAULT_SSH_URL})
   --use-gitignore      Añadir exclusiones también a .gitignore (además de .git/info/exclude)

@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-TARGET_DIR="${HOME}/kb-wiki"
+TARGET_DIR="${HOME}/dev/docs/kb-wiki"
 COMMIT_MSG="docs: sync wiki $(date '+%Y-%m-%d %H:%M')"
 PULL_ONLY=false
 
@@ -12,7 +12,7 @@ Uso: $(basename "$0") [opciones]
 Sincroniza el vault local de Obsidian con el repositorio remoto de GitHub Wiki.
 
 Opciones:
-  --dir <ruta>          Directorio local del vault (por defecto: ~/kb-wiki)
+  --dir <ruta>          Directorio local del vault (por defecto: ~/dev/docs/kb-wiki)
   -m, --message <msg>   Mensaje del commit (por defecto: timestamp actual)
   --pull-only           Solo traer cambios remotos (git pull --rebase)
   -h, --help            Mostrar esta ayuda

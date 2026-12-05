@@ -8,7 +8,7 @@ Esta guía resume el flujo de trabajo diario y las convenciones para que todo lo
 
 ### Opción 1: Desde Obsidian (con plugin Obsidian Git)
 
-1. Abre el vault `~/kb-wiki` (si activaste **Pull on startup**, traerá los últimos cambios automáticamente).
+1. Abre el vault `~/dev/docs/kb-wiki` (si activaste **Pull on startup**, traerá los últimos cambios automáticamente).
 2. Edita o crea tus notas en Markdown.
 3. Usa el atajo o comando **Git: Commit-and-sync** (o deja que actúe el intervalo automático).
 
@@ -30,7 +30,7 @@ Con el script incluido en este proyecto:
 O manualmente con Git:
 
 ```bash
-cd ~/kb-wiki
+cd ~/dev/docs/kb-wiki
 git status
 git add -A
 git commit -m "docs: actualizar notas"
@@ -75,7 +75,7 @@ Tanto Obsidian como GitHub renderizan los bloques de alerta estándar:
 
 GitHub Wiki tiene una particularidad importante con las subcarpetas:
 
-- **Estructura plana (recomendada):** guarda todas las páginas `.md` en la raíz del vault (`~/kb-wiki/`) y las imágenes en `~/kb-wiki/images/`. Así, todos los nombres de página son únicos y fáciles de enlazar tanto en Obsidian como en la barra lateral de GitHub Wiki.
+- **Estructura plana (recomendada):** guarda todas las páginas `.md` en la raíz del vault (`~/dev/docs/kb-wiki/`) y las imágenes en `~/dev/docs/kb-wiki/images/`. Así, todos los nombres de página son únicos y fáciles de enlazar tanto en Obsidian como en la barra lateral de GitHub Wiki.
 - **Si usas subcarpetas:**
   1. Evita anidar muchos niveles (máximo 1 nivel, por ejemplo `linux/comandos.md`).
   2. Usa siempre **rutas relativas explícitas** en los enlaces: `[Comandos](linux/comandos.md)` o `[Inicio](../Home.md)`.

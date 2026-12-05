@@ -35,11 +35,11 @@ A partir de este momento ya existe el repositorio Git `https://github.com/applea
 Desde la raíz de este proyecto, ejecuta:
 
 ```bash
-# Por HTTPS en ~/kb-wiki (por defecto)
+# Por HTTPS en ~/dev/docs/kb-wiki (por defecto)
 ./scripts/setup-wiki.sh
 
 # Instalación completa: SSH + plantillas + plugin Obsidian Git + abrir en Obsidian
-./scripts/setup-wiki.sh --ssh --dir ~/kb-wiki --with-templates --with-git-plugin --open
+./scripts/setup-wiki.sh --ssh --dir ~/dev/docs/kb-wiki --with-templates --with-git-plugin --open
 
 # O equivalente con just:
 just install --with-git-plugin --open
@@ -49,7 +49,7 @@ Opciones disponibles en `scripts/setup-wiki.sh`:
 
 | Opción | Descripción |
 | :--- | :--- |
-| `--dir <ruta>` | Ruta local del vault (por defecto `~/kb-wiki`). |
+| `--dir <ruta>` | Ruta local del vault (por defecto `~/dev/docs/kb-wiki`). |
 | `--repo <url>` | URL personalizada del repositorio `.wiki.git`. |
 | `--ssh` | Usa `git@github.com:applearrow/kb.wiki.git`. |
 | `--use-gitignore` | Además de `.git/info/exclude`, escribe las exclusiones en `.gitignore` del vault (útil si clonas la wiki en varios equipos). |
@@ -62,8 +62,8 @@ Opciones disponibles en `scripts/setup-wiki.sh`:
 Si prefieres hacerlo sin el script:
 
 ```bash
-git clone https://github.com/applearrow/kb.wiki.git ~/kb-wiki
-mkdir -p ~/kb-wiki/images
+git clone https://github.com/applearrow/kb.wiki.git ~/dev/docs/kb-wiki
+mkdir -p ~/dev/docs/kb-wiki/images
 ```
 
 ---
@@ -72,7 +72,7 @@ mkdir -p ~/kb-wiki/images
 
 1. Abre **Obsidian**.
 2. Selecciona **Open folder as vault** (Abrir carpeta como bóveda).
-3. Elige la carpeta `~/kb-wiki` (o la ruta que hayas indicado en `--dir`).
+3. Elige la carpeta `~/dev/docs/kb-wiki` (o la ruta que hayas indicado en `--dir`).
 
 ---
 
@@ -84,7 +84,7 @@ Si usaste `scripts/setup-wiki.sh`, los ajustes **1, 2 y 3** ya quedan aplicados 
 
 Obsidian guarda sus preferencias, tema, estado del workspace y plugins dentro de `.obsidian/`. No debe subirse a GitHub Wiki.
 
-Añade estas líneas en `~/kb-wiki/.git/info/exclude`:
+Añade estas líneas en `~/dev/docs/kb-wiki/.git/info/exclude`:
 
 ```gitignore
 .obsidian/
@@ -162,7 +162,7 @@ Esto descarga la versión pineada (`v2.44.0`) del plugin en `.obsidian/plugins/o
 1. Crea una página de prueba en Obsidian llamada `Pagina-de-prueba.md`.
 2. Añade un enlace desde `Home.md` hacia `Pagina-de-prueba.md` y comprueba que Obsidian genere `[Pagina-de-prueba](Pagina-de-prueba.md)`.
 3. Pega una captura de pantalla y comprueba que:
-   - El archivo se guarda dentro de `~/kb-wiki/images/`.
+   - El archivo se guarda dentro de `~/dev/docs/kb-wiki/images/`.
    - El enlace insertado tiene el formato `![](images/...)` y **no** `![[...]]`.
-4. Ejecuta `git -C ~/kb-wiki status` y comprueba que **no aparece `.obsidian/`** en la lista de archivos sin seguimiento.
+4. Ejecuta `git -C ~/dev/docs/kb-wiki status` y comprueba que **no aparece `.obsidian/`** en la lista de archivos sin seguimiento.
 5. Sincroniza con `./scripts/sync-wiki.sh` (o desde Obsidian Git) y abre `https://github.com/applearrow/kb/wiki` para verificar que tanto los enlaces como la imagen se ven correctamente.
